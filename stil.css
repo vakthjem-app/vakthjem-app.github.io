@@ -1,0 +1,52 @@
+/* VaktHjem – personvern og support. Ingen eksterne skrifter, ingen sporing. */
+:root {
+  --navy: #1d3f5a;
+  --blue: #437b98;
+  --light: #96cad3;
+  --mint: #e8f2f1;
+  --text: #1f2a33;
+  --muted: #5b6b78;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--mint);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid #d6e6e8;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding-top: 16px; padding-bottom: 16px; flex-wrap: wrap;
+}
+header img { height: 30px; width: auto; display: block; }
+nav a {
+  color: var(--navy); text-decoration: none; font-weight: 600;
+  margin-left: 18px; font-size: 15px;
+}
+nav a[aria-current="page"] { color: var(--blue); }
+main .wrap { padding-top: 32px; padding-bottom: 48px; }
+.card {
+  background: #fff; border-radius: 16px; padding: 24px 24px 8px;
+  margin-bottom: 20px; box-shadow: 0 1px 2px rgba(29, 63, 90, .06);
+}
+h1 { color: var(--navy); font-size: clamp(26px, 7vw, 32px); line-height: 1.2; margin: 0 0 8px; overflow-wrap: break-word; hyphens: auto; }
+h2 { color: var(--navy); font-size: 21px; margin: 0 0 12px; }
+h3 { color: var(--navy); font-size: 17px; margin: 20px 0 6px; }
+p, ul, ol { margin: 0 0 16px; }
+li { margin-bottom: 6px; }
+.lead { color: var(--muted); margin-bottom: 28px; }
+a { color: var(--blue); }
+.contact {
+  background: var(--navy); color: #fff; border-radius: 16px; padding: 22px 24px; margin-bottom: 20px;
+}
+.contact h2 { color: #fff; }
+.contact a { color: var(--light); font-weight: 600; }
+footer { color: var(--muted); font-size: 14px; text-align: center; padding: 0 20px 40px; }
+/* Plassholder som MÅ fylles ut før publisering. */
+.mangler { background: #ffe08a; color: #5a4300; padding: 0 4px; border-radius: 4px; font-weight: 600; }
